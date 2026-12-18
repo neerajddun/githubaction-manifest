@@ -6,4 +6,4 @@ def bye():
   print(" Bye to all !")
 
 print(hello())
-print(Bye())
+print(bye())
