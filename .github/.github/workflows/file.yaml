@@ -1,1 +1,23 @@
+name: Test Workflow
 
+on: push
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Say hello
+        run: echo "Hello from GitHub Actions"
+
+      - name: Show system info
+        run: |
+          whoami
+          uname -a
+          python3 --version
+          docker --version
+
+      - name: List repo files
+        run: ls -la
