@@ -5,5 +5,6 @@ def hello():
 def bye():
   print(" Bye to all !")
 
-print(hello())
-print(bye())
+
+hello()
+bye()
